@@ -82,6 +82,14 @@ footer a{color:#fff}
 .gallery figure.tall{grid-row:span 2}
 .gallery img{width:100%;height:100%;object-fit:cover;display:block}
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font-size:14px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.leaders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 34px}
+.leader{background:#fff;border:1px solid #d6e0d3;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.leader .ph{width:84px;height:84px;border-radius:50%;background:var(--green);color:var(--gold);display:grid;place-items:center;font:700 28px Fraunces,Georgia,serif;overflow:hidden}
+.leader .ph img{width:100%;height:100%;object-fit:cover}
+.leader h3{margin:0;font:700 20px/1.2 Fraunces,Georgia,serif;color:var(--ink)}
+.leader .role{color:var(--green);font-weight:700;font-size:14px;margin-top:-6px}
+.leader p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:860px){.leaders{grid-template-columns:minmax(0,1fr)}.trust .team{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:860px){.film{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.hero .wrap,.season,.trust .wrap{grid-template-columns:minmax(0,1fr)}.scene{min-height:300px;margin-inline:calc(-1*max(5vw,16px))}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.levels{grid-template-columns:repeat(2,minmax(0,1fr))}.programs{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}nav .links a:not(.btn){display:none}}
 @media(max-width:460px){.levels{grid-template-columns:minmax(0,1fr)}.team{grid-template-columns:minmax(0,1fr)}}
@@ -214,25 +222,27 @@ footer a{color:#fff}
   </div>
 </div></section>
 
-<section class="band trust" id="about"><div class="wrap">
-  <div>
+<section class="band trust" id="about"><div class="wrap" style="display:block">
+  <div style="max-width:760px">
     <h2>Who we are</h2>
     <p>Children Rescue and Rehabilitation Network Inc is a faith-based nonprofit founded in Georgia in 2017. We serve women, children and families in Georgia and rural Nigeria, and from January 2027 in Mexico.</p>
     <p>Registered 501(c)(3) public charity since 2020, EIN 85-2444386. Gifts are tax deductible as the law allows.</p>
   </div>
-  <div>
-    <h2 style="font-size:24px">Our team</h2>
-    <ul class="team">
-      <li>Ujunwa Princess Udeani<small>Founder and President</small></li>
-      <li>Dr. Katampe Abraham<small>Board Chairman</small></li>
-      <li>Krystal N. Ikemba-Madu<small>Vice President</small></li>
-      <li>Mary N. Chukwu<small>Chief Operating Officer</small></li>
-      <li>Cornelius Emeka Ani<small>Board of Directors</small></li>
-      <li>Jay Klapper<small>Educational Programme Coordinator</small></li>
-      <li>Jennifer C. Alex<small>Autism Programme Associate</small></li>
-      <li>Maria Burlacu<small>Global Wellness and Operations</small></li>
-    </ul>
+  <h2 style="font-size:26px;margin-top:34px" id="team">Our team</h2>
+  <div class="leaders">
+    <article class="leader"><div class="ph">UP</div><h3>Dr. Ujunwa Princess Udeani</h3><div class="role">Founder and President</div><p>Princess founded CRR Network in 2017 to give girls rescued from the street a trade, a classroom and a way out. A healthcare technology leader, PMP and author of more than 15 books, she began building software after seeing the families of Ashishi Owo drink from a pond, and created Selah so this work is funded all year, not once a year.</p></article>
+    <article class="leader"><div class="ph">MA</div><h3>Mitchel C. Alex</h3><div class="role">Programmes and Technology</div><p>Mitchel brings a master's in healthcare management, the PMP credential and years in medical IT to planning our outreach. A founder of the Qivo video platform, Mitchel serves in the US Army and helps make sure every gift is tracked and every trip runs on time.</p></article>
+    <article class="leader"><div class="ph">JA</div><h3>Jennifer C. Alex</h3><div class="role">Autism Programme Lead</div><p>Jennifer is a Registered Behavior Technician and a psychology graduate of Florida International University, studying to become a Board Certified Behavior Analyst. She founded LoopUps, an autism support platform, and leads our programme to place 500 learning tablets with children with autism and their mothers.</p></article>
   </div>
+  <h3 style="font:700 20px Fraunces,Georgia,serif;margin:0 0 10px">Board and leadership</h3>
+  <ul class="team" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <li>Dr. Katampe Abraham<small>Board Chairman</small></li>
+    <li>Krystal N. Ikemba-Madu<small>Vice President</small></li>
+    <li>Mary N. Chukwu<small>Chief Operating Officer</small></li>
+    <li>Cornelius Emeka Ani<small>Board of Directors</small></li>
+    <li>Jay Klapper<small>Educational Programme Coordinator</small></li>
+    <li>Maria Burlacu<small>Global Wellness and Operations</small></li>
+  </ul>
 </div></section>
 
 <footer class="band"><div class="wrap">
