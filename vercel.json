@@ -1,7 +1,7 @@
 {
   "framework": null,
   "installCommand": "echo no install needed",
-  "buildCommand": "mkdir -p dist && cp -r index.html favicon.svg og.png robots.txt sitemap.xml img media dist/",
+  "buildCommand": "mkdir -p dist && cp -r index.html selah.html season-of-hope.html llms.txt e146648d3e324d23a6b848fded3bac85.txt favicon.svg og.png robots.txt sitemap.xml img media dist/",
   "outputDirectory": "dist",
   "cleanUrls": true,
   "headers": [
